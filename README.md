@@ -6,7 +6,7 @@
 
 ---
 
-**Currently:** [n8n Workflow Hardening Audit](https://luluhsiao99.github.io/n8n-workflow-audit/) — a static 10-check review of one n8n workflow you already run: 12 findings ranked by severity, a fix list, and handover docs you keep. Free 3 red flags in 24 hours: send one exported workflow JSON. One-pager: [English](https://luluhsiao99.github.io/n8n-workflow-audit/one-pager-en.html) · [中文](https://luluhsiao99.github.io/n8n-workflow-audit/one-pager.html) · [code & sample report](https://github.com/luluhsiao99/n8n-workflow-audit)
+**Currently:** [n8n Workflow Hardening Audit](https://luluhsiao99.github.io/n8n-workflow-audit/) — a static review of one n8n workflow you already run: ranked findings, a fix list, and handover docs you keep. One-pager: [English](https://luluhsiao99.github.io/n8n-workflow-audit/one-pager-en.html) · [中文](https://luluhsiao99.github.io/n8n-workflow-audit/one-pager.html) · [code & sample report](https://github.com/luluhsiao99/n8n-workflow-audit)
 
 **Recent builds**
 
